@@ -147,6 +147,7 @@ This repository contains my ongoing LeetCode practice and Java solutions, with a
 ## String
 |  |
 | ------- |
+| [0006-zigzag-conversion](https://github.com/rabindrakumar9392/Java-DSA/tree/master/0006-zigzag-conversion) |
 | [0012-integer-to-roman](https://github.com/rabindrakumar9392/Java-DSA/tree/master/0012-integer-to-roman) |
 | [0020-valid-parentheses](https://github.com/rabindrakumar9392/Java-DSA/tree/master/0020-valid-parentheses) |
 | [0241-different-ways-to-add-parentheses](https://github.com/rabindrakumar9392/Java-DSA/tree/master/0241-different-ways-to-add-parentheses) |
