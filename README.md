@@ -64,6 +64,7 @@ This repository contains my ongoing LeetCode practice and Java solutions, with a
 | [0027-remove-element](https://github.com/rabindrakumar9392/Java-DSA/tree/master/0027-remove-element) |
 | [0048-rotate-image](https://github.com/rabindrakumar9392/Java-DSA/tree/master/0048-rotate-image) |
 | [0053-maximum-subarray](https://github.com/rabindrakumar9392/Java-DSA/tree/master/0053-maximum-subarray) |
+| [0078-subsets](https://github.com/rabindrakumar9392/Java-DSA/tree/master/0078-subsets) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/rabindrakumar9392/Java-DSA/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0118-pascals-triangle](https://github.com/rabindrakumar9392/Java-DSA/tree/master/0118-pascals-triangle) |
 | [0120-triangle](https://github.com/rabindrakumar9392/Java-DSA/tree/master/0120-triangle) |
@@ -263,6 +264,7 @@ This repository contains my ongoing LeetCode practice and Java solutions, with a
 ## Bit Manipulation
 |  |
 | ------- |
+| [0078-subsets](https://github.com/rabindrakumar9392/Java-DSA/tree/master/0078-subsets) |
 | [0190-reverse-bits](https://github.com/rabindrakumar9392/Java-DSA/tree/master/0190-reverse-bits) |
 | [0268-missing-number](https://github.com/rabindrakumar9392/Java-DSA/tree/master/0268-missing-number) |
 | [1486-xor-operation-in-an-array](https://github.com/rabindrakumar9392/Java-DSA/tree/master/1486-xor-operation-in-an-array) |
@@ -376,4 +378,8 @@ This repository contains my ongoing LeetCode practice and Java solutions, with a
 | ------- |
 | [1480-running-sum-of-1d-array](https://github.com/rabindrakumar9392/Java-DSA/tree/master/1480-running-sum-of-1d-array) |
 | [2574-left-and-right-sum-differences](https://github.com/rabindrakumar9392/Java-DSA/tree/master/2574-left-and-right-sum-differences) |
+## Backtracking
+|  |
+| ------- |
+| [0078-subsets](https://github.com/rabindrakumar9392/Java-DSA/tree/master/0078-subsets) |
 <!---LeetCode Topics End-->
