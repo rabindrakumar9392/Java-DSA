@@ -171,6 +171,7 @@ This repository contains my ongoing LeetCode practice and Java solutions, with a
 | ------- |
 | [0012-integer-to-roman](https://github.com/rabindrakumar9392/Java-DSA/tree/master/0012-integer-to-roman) |
 | [0048-rotate-image](https://github.com/rabindrakumar9392/Java-DSA/tree/master/0048-rotate-image) |
+| [0050-powx-n](https://github.com/rabindrakumar9392/Java-DSA/tree/master/0050-powx-n) |
 | [0070-climbing-stairs](https://github.com/rabindrakumar9392/Java-DSA/tree/master/0070-climbing-stairs) |
 | [0241-different-ways-to-add-parentheses](https://github.com/rabindrakumar9392/Java-DSA/tree/master/0241-different-ways-to-add-parentheses) |
 | [0258-add-digits](https://github.com/rabindrakumar9392/Java-DSA/tree/master/0258-add-digits) |
@@ -245,6 +246,7 @@ This repository contains my ongoing LeetCode practice and Java solutions, with a
 |  |
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/rabindrakumar9392/Java-DSA/tree/master/0021-merge-two-sorted-lists) |
+| [0050-powx-n](https://github.com/rabindrakumar9392/Java-DSA/tree/master/0050-powx-n) |
 | [0241-different-ways-to-add-parentheses](https://github.com/rabindrakumar9392/Java-DSA/tree/master/0241-different-ways-to-add-parentheses) |
 | [0509-fibonacci-number](https://github.com/rabindrakumar9392/Java-DSA/tree/master/0509-fibonacci-number) |
 ## Memoization
