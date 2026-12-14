@@ -185,6 +185,7 @@ This repository contains my ongoing LeetCode practice and Java solutions, with a
 | [1812-determine-color-of-a-chessboard-square](https://github.com/rabindrakumar9392/Java-DSA/tree/master/1812-determine-color-of-a-chessboard-square) |
 | [1822-sign-of-the-product-of-an-array](https://github.com/rabindrakumar9392/Java-DSA/tree/master/1822-sign-of-the-product-of-an-array) |
 | [2119-a-number-after-a-double-reversal](https://github.com/rabindrakumar9392/Java-DSA/tree/master/2119-a-number-after-a-double-reversal) |
+| [2169-count-operations-to-obtain-zero](https://github.com/rabindrakumar9392/Java-DSA/tree/master/2169-count-operations-to-obtain-zero) |
 | [2235-add-two-integers](https://github.com/rabindrakumar9392/Java-DSA/tree/master/2235-add-two-integers) |
 | [2413-smallest-even-multiple](https://github.com/rabindrakumar9392/Java-DSA/tree/master/2413-smallest-even-multiple) |
 | [2469-convert-the-temperature](https://github.com/rabindrakumar9392/Java-DSA/tree/master/2469-convert-the-temperature) |
@@ -204,6 +205,7 @@ This repository contains my ongoing LeetCode practice and Java solutions, with a
 | [0682-baseball-game](https://github.com/rabindrakumar9392/Java-DSA/tree/master/0682-baseball-game) |
 | [1920-build-array-from-permutation](https://github.com/rabindrakumar9392/Java-DSA/tree/master/1920-build-array-from-permutation) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/rabindrakumar9392/Java-DSA/tree/master/2011-final-value-of-variable-after-performing-operations) |
+| [2169-count-operations-to-obtain-zero](https://github.com/rabindrakumar9392/Java-DSA/tree/master/2169-count-operations-to-obtain-zero) |
 ## Number Theory
 |  |
 | ------- |
