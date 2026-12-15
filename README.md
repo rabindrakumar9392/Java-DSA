@@ -62,6 +62,7 @@ This repository contains my ongoing LeetCode practice and Java solutions, with a
 | [0015-3sum](https://github.com/rabindrakumar9392/Java-DSA/tree/master/0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/rabindrakumar9392/Java-DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/rabindrakumar9392/Java-DSA/tree/master/0027-remove-element) |
+| [0046-permutations](https://github.com/rabindrakumar9392/Java-DSA/tree/master/0046-permutations) |
 | [0048-rotate-image](https://github.com/rabindrakumar9392/Java-DSA/tree/master/0048-rotate-image) |
 | [0053-maximum-subarray](https://github.com/rabindrakumar9392/Java-DSA/tree/master/0053-maximum-subarray) |
 | [0078-subsets](https://github.com/rabindrakumar9392/Java-DSA/tree/master/0078-subsets) |
@@ -387,5 +388,6 @@ This repository contains my ongoing LeetCode practice and Java solutions, with a
 ## Backtracking
 |  |
 | ------- |
+| [0046-permutations](https://github.com/rabindrakumar9392/Java-DSA/tree/master/0046-permutations) |
 | [0078-subsets](https://github.com/rabindrakumar9392/Java-DSA/tree/master/0078-subsets) |
 <!---LeetCode Topics End-->
