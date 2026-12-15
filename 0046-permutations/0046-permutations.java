@@ -1,30 +1,30 @@
 class Solution {
     public List<List<Integer>> permute(int[] nums) {
-        List<List<Integer>> ans = new ArrayList<>();
-        List<Integer> temp = new ArrayList<>();
-        Set<Integer> set = new HashSet<>();
-        
-        backtrack(nums, ans, temp, set);
-        return ans;
+        List<List<Integer>> ansList = new ArrayList<>();
+        backtrack(ansList, new ArrayList<>(), nums);
+        return ansList;
     }
 
-    private void backtrack(int[] arr, List<List<Integer>> ans, List<Integer> temp, Set<Integer> st) {
-        if (temp.size() == arr.length) {
-            ans.add(new ArrayList<>(temp)); // Create a new copy of temp
+    private void backtrack(List<List<Integer>> ansList, ArrayList<Integer> tempList, int[] nums) {
+        // If we match the length, it is a permutation
+        if (tempList.size() == nums.length) {
+            ansList.add(new ArrayList<>(tempList));
             return;
         }
         
-        for (int i = 0; i < arr.length; i++) {
-            if (!st.contains(arr[i])) {
-                temp.add(arr[i]);
-                st.add(arr[i]);
-                
-                backtrack(arr, ans, temp, st);
-                
-                // Backtrack: remove the last added element
-                st.remove(temp.get(temp.size() - 1));
-                temp.remove(temp.size() - 1);
+        for (int number : nums) {
+            // Skip if we get the same element
+            if (tempList.contains(number)) {
+                continue;
             }
+            // Add the new element
+            tempList.add(number);
+
+            // Go back to try other elements
+            backtrack(ansList, tempList, nums);
+            
+            // Remove the element
+            tempList.remove(tempList.size() - 1);
         }
     }
 }
