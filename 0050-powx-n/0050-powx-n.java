@@ -9,11 +9,12 @@ class Solution {
         if(n<0){
             return 1/pow(x, n*-1);
         }
+        double half = pow(x, n / 2);
         if(n%2 == 0){
-            return pow(x * x, n/2);
+            return half * half;
         }
         else {
-            return x * pow(x*x, n/2);
+            return half * half * x;
         }
 }
     public double myPow(double x, int n) {
