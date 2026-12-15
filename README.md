@@ -153,6 +153,7 @@ This repository contains my ongoing LeetCode practice and Java solutions, with a
 | [0006-zigzag-conversion](https://github.com/rabindrakumar9392/Java-DSA/tree/master/0006-zigzag-conversion) |
 | [0012-integer-to-roman](https://github.com/rabindrakumar9392/Java-DSA/tree/master/0012-integer-to-roman) |
 | [0020-valid-parentheses](https://github.com/rabindrakumar9392/Java-DSA/tree/master/0020-valid-parentheses) |
+| [0038-count-and-say](https://github.com/rabindrakumar9392/Java-DSA/tree/master/0038-count-and-say) |
 | [0125-valid-palindrome](https://github.com/rabindrakumar9392/Java-DSA/tree/master/0125-valid-palindrome) |
 | [0241-different-ways-to-add-parentheses](https://github.com/rabindrakumar9392/Java-DSA/tree/master/0241-different-ways-to-add-parentheses) |
 | [0344-reverse-string](https://github.com/rabindrakumar9392/Java-DSA/tree/master/0344-reverse-string) |
