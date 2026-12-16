@@ -177,6 +177,7 @@ This repository contains my ongoing LeetCode practice and Java solutions, with a
 | [0048-rotate-image](https://github.com/rabindrakumar9392/Java-DSA/tree/master/0048-rotate-image) |
 | [0050-powx-n](https://github.com/rabindrakumar9392/Java-DSA/tree/master/0050-powx-n) |
 | [0070-climbing-stairs](https://github.com/rabindrakumar9392/Java-DSA/tree/master/0070-climbing-stairs) |
+| [0231-power-of-two](https://github.com/rabindrakumar9392/Java-DSA/tree/master/0231-power-of-two) |
 | [0241-different-ways-to-add-parentheses](https://github.com/rabindrakumar9392/Java-DSA/tree/master/0241-different-ways-to-add-parentheses) |
 | [0258-add-digits](https://github.com/rabindrakumar9392/Java-DSA/tree/master/0258-add-digits) |
 | [0268-missing-number](https://github.com/rabindrakumar9392/Java-DSA/tree/master/0268-missing-number) |
@@ -255,6 +256,7 @@ This repository contains my ongoing LeetCode practice and Java solutions, with a
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/rabindrakumar9392/Java-DSA/tree/master/0021-merge-two-sorted-lists) |
 | [0050-powx-n](https://github.com/rabindrakumar9392/Java-DSA/tree/master/0050-powx-n) |
+| [0231-power-of-two](https://github.com/rabindrakumar9392/Java-DSA/tree/master/0231-power-of-two) |
 | [0241-different-ways-to-add-parentheses](https://github.com/rabindrakumar9392/Java-DSA/tree/master/0241-different-ways-to-add-parentheses) |
 | [0509-fibonacci-number](https://github.com/rabindrakumar9392/Java-DSA/tree/master/0509-fibonacci-number) |
 ## Memoization
@@ -276,6 +278,7 @@ This repository contains my ongoing LeetCode practice and Java solutions, with a
 | ------- |
 | [0078-subsets](https://github.com/rabindrakumar9392/Java-DSA/tree/master/0078-subsets) |
 | [0190-reverse-bits](https://github.com/rabindrakumar9392/Java-DSA/tree/master/0190-reverse-bits) |
+| [0231-power-of-two](https://github.com/rabindrakumar9392/Java-DSA/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/rabindrakumar9392/Java-DSA/tree/master/0268-missing-number) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/rabindrakumar9392/Java-DSA/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [1486-xor-operation-in-an-array](https://github.com/rabindrakumar9392/Java-DSA/tree/master/1486-xor-operation-in-an-array) |
