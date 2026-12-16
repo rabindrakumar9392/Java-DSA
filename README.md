@@ -182,6 +182,7 @@ This repository contains my ongoing LeetCode practice and Java solutions, with a
 | [0258-add-digits](https://github.com/rabindrakumar9392/Java-DSA/tree/master/0258-add-digits) |
 | [0268-missing-number](https://github.com/rabindrakumar9392/Java-DSA/tree/master/0268-missing-number) |
 | [0326-power-of-three](https://github.com/rabindrakumar9392/Java-DSA/tree/master/0326-power-of-three) |
+| [0342-power-of-four](https://github.com/rabindrakumar9392/Java-DSA/tree/master/0342-power-of-four) |
 | [0415-add-strings](https://github.com/rabindrakumar9392/Java-DSA/tree/master/0415-add-strings) |
 | [0509-fibonacci-number](https://github.com/rabindrakumar9392/Java-DSA/tree/master/0509-fibonacci-number) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/rabindrakumar9392/Java-DSA/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
@@ -260,6 +261,7 @@ This repository contains my ongoing LeetCode practice and Java solutions, with a
 | [0231-power-of-two](https://github.com/rabindrakumar9392/Java-DSA/tree/master/0231-power-of-two) |
 | [0241-different-ways-to-add-parentheses](https://github.com/rabindrakumar9392/Java-DSA/tree/master/0241-different-ways-to-add-parentheses) |
 | [0326-power-of-three](https://github.com/rabindrakumar9392/Java-DSA/tree/master/0326-power-of-three) |
+| [0342-power-of-four](https://github.com/rabindrakumar9392/Java-DSA/tree/master/0342-power-of-four) |
 | [0509-fibonacci-number](https://github.com/rabindrakumar9392/Java-DSA/tree/master/0509-fibonacci-number) |
 ## Memoization
 |  |
@@ -282,6 +284,7 @@ This repository contains my ongoing LeetCode practice and Java solutions, with a
 | [0190-reverse-bits](https://github.com/rabindrakumar9392/Java-DSA/tree/master/0190-reverse-bits) |
 | [0231-power-of-two](https://github.com/rabindrakumar9392/Java-DSA/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/rabindrakumar9392/Java-DSA/tree/master/0268-missing-number) |
+| [0342-power-of-four](https://github.com/rabindrakumar9392/Java-DSA/tree/master/0342-power-of-four) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/rabindrakumar9392/Java-DSA/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [1486-xor-operation-in-an-array](https://github.com/rabindrakumar9392/Java-DSA/tree/master/1486-xor-operation-in-an-array) |
 ## Polygons
