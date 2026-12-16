@@ -181,6 +181,7 @@ This repository contains my ongoing LeetCode practice and Java solutions, with a
 | [0241-different-ways-to-add-parentheses](https://github.com/rabindrakumar9392/Java-DSA/tree/master/0241-different-ways-to-add-parentheses) |
 | [0258-add-digits](https://github.com/rabindrakumar9392/Java-DSA/tree/master/0258-add-digits) |
 | [0268-missing-number](https://github.com/rabindrakumar9392/Java-DSA/tree/master/0268-missing-number) |
+| [0326-power-of-three](https://github.com/rabindrakumar9392/Java-DSA/tree/master/0326-power-of-three) |
 | [0415-add-strings](https://github.com/rabindrakumar9392/Java-DSA/tree/master/0415-add-strings) |
 | [0509-fibonacci-number](https://github.com/rabindrakumar9392/Java-DSA/tree/master/0509-fibonacci-number) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/rabindrakumar9392/Java-DSA/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
@@ -258,6 +259,7 @@ This repository contains my ongoing LeetCode practice and Java solutions, with a
 | [0050-powx-n](https://github.com/rabindrakumar9392/Java-DSA/tree/master/0050-powx-n) |
 | [0231-power-of-two](https://github.com/rabindrakumar9392/Java-DSA/tree/master/0231-power-of-two) |
 | [0241-different-ways-to-add-parentheses](https://github.com/rabindrakumar9392/Java-DSA/tree/master/0241-different-ways-to-add-parentheses) |
+| [0326-power-of-three](https://github.com/rabindrakumar9392/Java-DSA/tree/master/0326-power-of-three) |
 | [0509-fibonacci-number](https://github.com/rabindrakumar9392/Java-DSA/tree/master/0509-fibonacci-number) |
 ## Memoization
 |  |
