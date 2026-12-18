@@ -95,6 +95,7 @@ This repository contains my ongoing LeetCode practice and Java solutions, with a
 | [1822-sign-of-the-product-of-an-array](https://github.com/rabindrakumar9392/Java-DSA/tree/master/1822-sign-of-the-product-of-an-array) |
 | [1920-build-array-from-permutation](https://github.com/rabindrakumar9392/Java-DSA/tree/master/1920-build-array-from-permutation) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/rabindrakumar9392/Java-DSA/tree/master/2011-final-value-of-variable-after-performing-operations) |
+| [2094-finding-3-digit-even-numbers](https://github.com/rabindrakumar9392/Java-DSA/tree/master/2094-finding-3-digit-even-numbers) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/rabindrakumar9392/Java-DSA/tree/master/2108-find-first-palindromic-string-in-the-array) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/rabindrakumar9392/Java-DSA/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/rabindrakumar9392/Java-DSA/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
@@ -113,6 +114,7 @@ This repository contains my ongoing LeetCode practice and Java solutions, with a
 | [0771-jewels-and-stones](https://github.com/rabindrakumar9392/Java-DSA/tree/master/0771-jewels-and-stones) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/rabindrakumar9392/Java-DSA/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1512-number-of-good-pairs](https://github.com/rabindrakumar9392/Java-DSA/tree/master/1512-number-of-good-pairs) |
+| [2094-finding-3-digit-even-numbers](https://github.com/rabindrakumar9392/Java-DSA/tree/master/2094-finding-3-digit-even-numbers) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -136,6 +138,7 @@ This repository contains my ongoing LeetCode practice and Java solutions, with a
 | [0922-sort-array-by-parity-ii](https://github.com/rabindrakumar9392/Java-DSA/tree/master/0922-sort-array-by-parity-ii) |
 | [1051-height-checker](https://github.com/rabindrakumar9392/Java-DSA/tree/master/1051-height-checker) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/rabindrakumar9392/Java-DSA/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+| [2094-finding-3-digit-even-numbers](https://github.com/rabindrakumar9392/Java-DSA/tree/master/2094-finding-3-digit-even-numbers) |
 | [3024-type-of-triangle](https://github.com/rabindrakumar9392/Java-DSA/tree/master/3024-type-of-triangle) |
 ## Counting
 |  |
@@ -263,6 +266,7 @@ This repository contains my ongoing LeetCode practice and Java solutions, with a
 | [0326-power-of-three](https://github.com/rabindrakumar9392/Java-DSA/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/rabindrakumar9392/Java-DSA/tree/master/0342-power-of-four) |
 | [0509-fibonacci-number](https://github.com/rabindrakumar9392/Java-DSA/tree/master/0509-fibonacci-number) |
+| [2094-finding-3-digit-even-numbers](https://github.com/rabindrakumar9392/Java-DSA/tree/master/2094-finding-3-digit-even-numbers) |
 ## Memoization
 |  |
 | ------- |
@@ -272,6 +276,7 @@ This repository contains my ongoing LeetCode practice and Java solutions, with a
 ## Enumeration
 |  |
 | ------- |
+| [2094-finding-3-digit-even-numbers](https://github.com/rabindrakumar9392/Java-DSA/tree/master/2094-finding-3-digit-even-numbers) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/rabindrakumar9392/Java-DSA/tree/master/3345-smallest-divisible-digit-product-i) |
 ## Sliding Window
 |  |
