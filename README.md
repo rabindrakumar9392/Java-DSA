@@ -123,6 +123,7 @@ This repository contains my ongoing LeetCode practice and Java solutions, with a
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/rabindrakumar9392/Java-DSA/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0169-majority-element](https://github.com/rabindrakumar9392/Java-DSA/tree/master/0169-majority-element) |
 | [0190-reverse-bits](https://github.com/rabindrakumar9392/Java-DSA/tree/master/0190-reverse-bits) |
+| [0191-number-of-1-bits](https://github.com/rabindrakumar9392/Java-DSA/tree/master/0191-number-of-1-bits) |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/rabindrakumar9392/Java-DSA/tree/master/0315-count-of-smaller-numbers-after-self) |
 | [0493-reverse-pairs](https://github.com/rabindrakumar9392/Java-DSA/tree/master/0493-reverse-pairs) |
 | [0912-sort-an-array](https://github.com/rabindrakumar9392/Java-DSA/tree/master/0912-sort-an-array) |
@@ -287,6 +288,7 @@ This repository contains my ongoing LeetCode practice and Java solutions, with a
 | ------- |
 | [0078-subsets](https://github.com/rabindrakumar9392/Java-DSA/tree/master/0078-subsets) |
 | [0190-reverse-bits](https://github.com/rabindrakumar9392/Java-DSA/tree/master/0190-reverse-bits) |
+| [0191-number-of-1-bits](https://github.com/rabindrakumar9392/Java-DSA/tree/master/0191-number-of-1-bits) |
 | [0231-power-of-two](https://github.com/rabindrakumar9392/Java-DSA/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/rabindrakumar9392/Java-DSA/tree/master/0268-missing-number) |
 | [0342-power-of-four](https://github.com/rabindrakumar9392/Java-DSA/tree/master/0342-power-of-four) |
