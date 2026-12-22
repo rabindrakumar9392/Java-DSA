@@ -64,6 +64,7 @@ This repository contains my ongoing LeetCode practice and Java solutions, with a
 | [0027-remove-element](https://github.com/rabindrakumar9392/Java-DSA/tree/master/0027-remove-element) |
 | [0046-permutations](https://github.com/rabindrakumar9392/Java-DSA/tree/master/0046-permutations) |
 | [0048-rotate-image](https://github.com/rabindrakumar9392/Java-DSA/tree/master/0048-rotate-image) |
+| [0051-n-queens](https://github.com/rabindrakumar9392/Java-DSA/tree/master/0051-n-queens) |
 | [0053-maximum-subarray](https://github.com/rabindrakumar9392/Java-DSA/tree/master/0053-maximum-subarray) |
 | [0078-subsets](https://github.com/rabindrakumar9392/Java-DSA/tree/master/0078-subsets) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/rabindrakumar9392/Java-DSA/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
@@ -413,5 +414,10 @@ This repository contains my ongoing LeetCode practice and Java solutions, with a
 |  |
 | ------- |
 | [0046-permutations](https://github.com/rabindrakumar9392/Java-DSA/tree/master/0046-permutations) |
+| [0051-n-queens](https://github.com/rabindrakumar9392/Java-DSA/tree/master/0051-n-queens) |
 | [0078-subsets](https://github.com/rabindrakumar9392/Java-DSA/tree/master/0078-subsets) |
+## Algorithm X
+|  |
+| ------- |
+| [0051-n-queens](https://github.com/rabindrakumar9392/Java-DSA/tree/master/0051-n-queens) |
 <!---LeetCode Topics End-->
